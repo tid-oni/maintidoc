@@ -24,7 +24,7 @@ processeur, plus lentement). Environ 3,5 Go de modèles sont téléchargés au p
 multilingue 1,15 Go).
 
 ```bash
-git clone --branch v0.2-L2 https://github.com/heba-bl/maintidoc-.git maintidoc
+git clone --branch v0.2-L2 https://github.com/tid-oni/maintidoc.git maintidoc
 cd maintidoc
 python -m venv .venv
 # Windows : .venv\Scripts\activate      Linux / macOS : source .venv/bin/activate
